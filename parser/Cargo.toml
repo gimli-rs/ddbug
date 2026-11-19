@@ -14,7 +14,7 @@ fnv = "1.0"
 gimli = "0.34.0"
 log = "0.4"
 memmap2 = "0.9.4"
-object = { version = "0.40.0", features = ["wasm"] }
+object = { version = "0.41.0", features = ["wasm"] }
 
 [features]
 default = []
